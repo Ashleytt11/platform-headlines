@@ -1,0 +1,4 @@
+interface:
+  display_name: "科技内容起标题"
+  short_description: "按平台为科技、AI、科研和工程内容起标题并核对证据和承诺"
+  default_prompt: "用 $platform-headlines 按我给的科技正文和平台起标题，给出主推和角度不同的备选。"
